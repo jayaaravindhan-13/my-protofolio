@@ -1,86 +1,122 @@
-// Toggle icon navbar
-let menuIcon = document.querySelector('#menu-icon');
-let navbar = document.querySelector('.navbar');
+// Mobile navigation
+const menuButton = document.querySelector('#menu-icon');
+const navbar = document.querySelector('#navbar');
+const navLinks = document.querySelectorAll('.navbar a');
 
-if (menuIcon && navbar) {
-    menuIcon.onclick = () => {
-        menuIcon.classList.toggle('bx-x');
-        navbar.classList.toggle('active');
-    }
+function closeMenu() {
+  if (!menuButton || !navbar) return;
+  navbar.classList.remove('active');
+  menuButton.setAttribute('aria-expanded', 'false');
+  menuButton.setAttribute('aria-label', 'Open navigation');
+  const icon = menuButton.querySelector('i');
+  if (icon) icon.className = 'bx bx-menu';
 }
 
-// Scroll sections
-let sections = document.querySelectorAll('section, .education-row#internship');
-let navLinks = document.querySelectorAll('header nav a');
+if (menuButton && navbar) {
+  menuButton.addEventListener('click', () => {
+    const isOpen = navbar.classList.toggle('active');
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+    menuButton.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    const icon = menuButton.querySelector('i');
+    if (icon) icon.className = isOpen ? 'bx bx-x' : 'bx bx-menu';
+  });
+}
 
-window.onscroll = () => {
-    sections.forEach(sec => {
-        let top = window.scrollY;
-        let offset = sec.offsetTop - 100;
-        let height = sec.offsetHeight;
-        let id = sec.getAttribute('id');
+navLinks.forEach(link => link.addEventListener('click', closeMenu));
 
-        if (top >= offset && top < offset + height) {
-            navLinks.forEach(links => {
-                links.classList.remove('active');
-            });
+// Sticky header and active navigation
+const header = document.querySelector('.header');
+const sections = document.querySelectorAll('main section[id]');
 
-            // select the active link and add class
-            let activeLink = document.querySelector(`header nav a[href*="${id}"]`);
-            if (activeLink) activeLink.classList.add('active');
+function updateScrollState() {
+  const scrollY = window.scrollY;
 
-            sec.classList.add('show-animate');
+  if (header) header.classList.toggle('sticky', scrollY > 40);
 
-            if (id === 'skills') {
-                let progressCircles = document.querySelectorAll('.progress-circle');
-                progressCircles.forEach(circle => {
-                    if (!circle.classList.contains('animated')) {
-                        circle.classList.add('animated');
-                        let progress = circle.getAttribute('data-progress');
-                        circle.style.setProperty('--progress', progress);
-                    }
-                });
-            }
-        } else {
-            sec.classList.remove('show-animate');
-        }
+  let currentId = 'home';
+  sections.forEach(section => {
+    if (scrollY >= section.offsetTop - 150) currentId = section.id;
+  });
+
+  navLinks.forEach(link => {
+    const active = link.getAttribute('href') === `#${currentId}`;
+    link.classList.toggle('active', active);
+  });
+}
+
+window.addEventListener('scroll', updateScrollState, { passive: true });
+window.addEventListener('resize', updateScrollState);
+updateScrollState();
+
+// Reveal elements as they enter the viewport
+const revealElements = document.querySelectorAll('.reveal');
+
+if ('IntersectionObserver' in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
     });
+  }, { threshold: 0.12 });
 
-    let header = document.querySelector('header');
-    header.classList.toggle('sticky', window.scrollY > 100);
-
-    menuIcon.classList.remove('bx-x');
-    navbar.classList.remove('active');
-
-    let footer = document.querySelector('footer');
-    if (footer) {
-        const reachedBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight;
-        footer.classList.toggle('show-animate', reachedBottom);
-    }
+  revealElements.forEach(element => revealObserver.observe(element));
+} else {
+  revealElements.forEach(element => element.classList.add('visible'));
 }
 
-// Call onScroll handler on load and resize to ensure footer state is set correctly
-window.addEventListener('load', () => {
-    onScroll();
-    setTimeout(onScroll, 200);
-});
-window.addEventListener('resize', onScroll);
-onScroll();
-
-// Digital clock
+// Footer clock (uses the visitor's local time)
 function updateClock() {
-    const now = new Date();
-    let hours = now.getHours();
-    const minutes = String(now.getMinutes()).padStart(2, '0');
-    const seconds = String(now.getSeconds()).padStart(2, '0');
-    const ampm = hours >= 12 ? 'PM' : 'AM';
-    hours = hours % 12 || 12;
-    const timeString = `${hours}:${minutes}:${seconds} ${ampm}`;
-    const clockEl = document.getElementById('digital-clock');
-    if (clockEl) {
-        clockEl.textContent = timeString;
-    }
+  const clock = document.querySelector('#digital-clock');
+  if (!clock) return;
+
+  clock.textContent = new Intl.DateTimeFormat(undefined, {
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: true
+  }).format(new Date());
 }
 
 updateClock();
-setInterval(updateClock, 1000);
+window.setInterval(updateClock, 1000);
+
+// Current copyright year
+const yearElement = document.querySelector('#year');
+if (yearElement) yearElement.textContent = new Date().getFullYear();
+
+// Contact form: open the visitor's email application with the form content.
+// For direct online submissions, connect a form backend/service.
+const contactForm = document.querySelector('#contact-form');
+const formNote = document.querySelector('#form-note');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', event => {
+    event.preventDefault();
+
+    const formData = new FormData(contactForm);
+    const name = String(formData.get('name') || '').trim();
+    const email = String(formData.get('email') || '').trim();
+    const mobile = String(formData.get('mobile') || '').trim();
+    const subject = String(formData.get('subject') || 'Portfolio enquiry').trim();
+    const message = String(formData.get('message') || '').trim();
+
+    const body = [
+      `Name: ${name}`,
+      `Email: ${email}`,
+      `Mobile: ${mobile || 'Not provided'}`,
+      '',
+      'Message:',
+      message
+    ].join('\n');
+
+    const mailto = `mailto:jayaaravindhan13@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    if (formNote) {
+      formNote.textContent = 'Your email app should open with the message. Please review and send it there.';
+    }
+
+    window.location.href = mailto;
+  });
+}
