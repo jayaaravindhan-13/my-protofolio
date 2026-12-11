@@ -1,27 +1,26 @@
-<!DOCTYPE html>
+DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <meta name="description" content="Jaya Aravindhan — Java Full Stack Developer portfolio showcasing skills, education, internships and projects.">
+  <meta name="theme-color" content="#081b29">
+  <title>Jaya Aravindhan | Java Full Stack Developer</title>
 
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-
-  <!-- box icons -->
-  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
-
 <body>
-
-  <!-- header design -->
+  <!-- Header -->
   <header class="header">
-    <a href="#" class="logo">Portfolio.<span class="animate" style="--i:1;"></span></a>
-
-    <div class="bx bx-menu" id="menu-icon"><span class="animate" style="--i:2;"></span></div>
-
-    <nav class="navbar">
+    <a href="#home" class="logo">Portfolio<span>.</span></a>
+    <button class="menu-toggle" id="menu-icon" aria-label="Open navigation" aria-expanded="false" aria-controls="navbar">
+      <i class="bx bx-menu"></i>
+    </button>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
       <a href="#home" class="active">Home</a>
       <a href="#about">About</a>
       <a href="#education">Education</a>
@@ -29,459 +28,291 @@
       <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
-
-      <span class="active-nav"></span>
-      <span class="animate" style="--i:2;"></span>
     </nav>
   </header>
 
-  <!-- home section design -->
-  <section class="home show-animate" id="home">
-    <div class="home-content">
-      <h1>Hi, I'm <span>Jaya Aravindhan</span><span class="animate" style="--i:2;"></span></h1>
-      <div class="text-animate">
-        <h3>Front-End Developer</h3>
-        <span class="animate" style="--i:3;"></span>
-      </div>
-      <p>I'm a passionate Frontend Developer dedicated to building engaging, responsive, and user-friendly web
-        interfaces.
-        My toolkit includes HTML, CSS, TypeScript, and UI/UX design principles, enabling me to create seamless
-        digital experiences. To the best of my knowledge, avidly seeks to serve a professional organization with
-        sincere devotion,
-        diligence, and commitment.
-        <span class="animate" style="--i:4;"></span>
-      </p>
-
-      <div class="btn-box">
-        <a href="#" class="btn">Hire Me</a>
-        <a href="#contact" class="btn">Let's Talk</a>
-        <span class="animate" style="--i:5;"></span>
-      </div>
-    </div>
-
-    <div class="home-sci">
-      <a href="#"><i class='bx bxl-facebook'></i></a>
-      <a href="#"><i class='bx bxl-twitter'></i></a>
-      <a href="#"><i class='bx bxl-linkedin'></i></a>
-      <span class="animate" style="--i:6;"></span>
-    </div>
-
-    <div class="home-imgHover"></div>
-    <span class="animate home-img" style="--i:7;"></span>
-  </section>
-
-  <!-- about section design -->
-  <section class="about" id="about">
-    <h2 class="heading">About <span>Me</span><span class="animate scroll" style="--i:1;"></span></h2>
-
-    <div class="about-img">
-      <img src="image/my pic.jpg" alt="">
-      <span class="circle-spin"></span>
-      <span class="animate scroll" style="--i:2;"></span>
-    </div>
-
-    <div class="about-content">
-      <h3>Hi there! Glad to see you here.<span class="animate scroll" style="--i:3;"></span></h3>
-      <p>Hello! Jaya Aravindhan here.!<br>
-        I'm a frontend developer with a strong passion for creating clean, responsive, and user-friendly web
-        interfaces.I enjoy collaborating
-        with teams, solving problems through code, and constantly learning new technologies to improve
-        performance and usability. My goal is always to build interfaces that not only look great but also feel
-        intuitive
-        and perform efficiently across all devices.<span class="animate scroll" style="--i:4;"></span>
-      </p>
-
-      <div class="btn-box btns">
-        <a href="#contact" class="btn">Contact Me</a>
-        <span class="animate scroll" style="--i:5;"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- education section design -->
-  <section class="education" id="education">
-    <h2 class="heading">My <span>Journey</span><span class="animate scroll" style="--i:1;"></span></h2>
-
-    <div class="education-row">
-      <div class="education-column">
-        <h3 class="title">Education<span class="animate scroll" style="--i:2;"></span></h3>
-
-        <div class="education-box">
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2017 - 2018</div>
-              <h3>Secondary School - Vira Raghava Higher Secondary</h3>
-              <p>Built a strong foundation in Science while actively participating in Science club
-                activities
-                Gained skills in teamwork, problem-solving, and leadership, shaping my academic and
-                personal growth.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i>2018 - 20</div>
-              <h3>Higher Secondary School - Vira Raghava Higher Secondary</h3>
-              <p>Studied Computer Science, Mathematics, and related subjects, building a strong technical
-                foundation.
-                Engaged in projects and competitions, developing problem-solving, coding, and analytical
-                skills.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2026</div>
-              <h3>Undergraduate - St.Joseph's College Of Engineering And Technology </h3>
-              <p>Studied core Computer Science subjects, including programming, data structures,
-                algorithms, and software development.
-                Completed projects and internships, enhancing problem-solving, coding, and practical
-                engineering skills.</p>
-            </div>
-          </div>
-
-          <span class="animate scroll" style="--i:3;"></span>
+  <main>
+    <!-- Home -->
+    <section class="home section" id="home">
+      <div class="home-content reveal">
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Jaya Aravindhan</span></h1>
+        <div class="role-line"><span class="typed-role">Java Full Stack Developer</span></div>
+        <p class="intro">
+          I'm a passionate Java Full Stack Developer dedicated to building responsive, efficient, and user-friendly web applications.
+          My technical skills include Java, JavaScript, HTML, CSS, React.js, Spring Boot, Hibernate, JDBC, Oracle SQL, and PostgreSQL.
+          I have hands-on experience in developing full-stack applications, designing database solutions, and implementing backend
+          functionality. I am eager to apply my technical knowledge, problem-solving abilities, and adaptability to contribute to a
+          professional organization with sincerity, dedication, and commitment while continuously learning and growing in the IT industry.
+        </p>
+        <div class="button-group">
+          <a class="btn btn-primary" href="#contact">Hire Me</a>
+          <a class="btn btn-outline" href="#contact">Let's Talk</a>
+        </div>
+        <div class="social-links" aria-label="Social links">
+          <a href="https://github.com/jayaaravindhan-13" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://www.linkedin.com/in/jaya-aravindhan-g-616ab0306" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bx bxl-linkedin"></i></a>
         </div>
       </div>
+      <div class="home-decoration" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+<img src="image/my pic.jpg" alt="Jaya Aravindhan" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+      </div>
+    </section>
 
-      <div class="education-column">
-        <h3 class="title">Certification<span class="animate scroll" style="--i:5;"></span></h3>
-
-        <div class="education-box">
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i>2025</div>
-              <h3>Human Computer Interaction- NPTEL</h3>
-              <p> Achieved a Silver Medal in a certified program on Human-Computer Interaction, demonstrating strong
-                skills in usability, user experience, and interface design.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2025</div>
-              <h3>Certificated Web Developer - Simplilearn</h3>
-              <p>Successfully completed a professional certification program, gaining expertise in HTML, CSS,
-                JavaScript, and responsive web design.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i>2025</div>
-              <h3> Data Analytics - NoviTech R&D</h3>
-              <p>Gained hands-on experience in collecting, cleaning, and analyzing datasets to extract meaningful
-                insights.
-                Created dashboards and visualizations to support data-driven decision-making.</p>
-            </div>
-          </div>
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i>2025</div>
-              <h3> Certified in Green Skills & Artificial Intelligence - Skills4Future</h3>
-              <p> Successfully completed a foundation program focused on sustainable practices and AI concepts, gaining
-                knowledge in emerging technologies and their real-world applications.</p>
-            </div>
-          </div>
-
-
-          <span class="animate scroll" style="--i:6;"></span>
+    <!-- About -->
+    <section class="about section section-alt" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+      </div>
+      <div class="about-layout">
+        <div class="about-photo reveal">
+          <img src="image/Animate img.jpeg" alt="Jaya Aravindhan" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <div class="photo-placeholder" aria-hidden="true"><i class="bx bx-user"></i><span>Jaya Aravindhan</span></div>
+          <div class="photo-ring"></div>
+        </div>
+        <div class="about-content reveal">
+          <h3>Hi there! Glad to see you here.</h3>
+          <p>
+            Hello! Jaya Aravindhan here. I'm a passionate Java Full Stack Developer with a strong interest in building robust,
+            scalable, and user-friendly web applications. I have a good understanding of Java, JavaScript, HTML, CSS, React.js,
+            Spring Boot, Hibernate, JDBC, Oracle SQL, and PostgreSQL. I enjoy developing innovative solutions, solving real-world
+            problems through coding, and continuously exploring new technologies. I believe in writing efficient code, creating
+            seamless user experiences, and collaborating effectively with teams. My goal is to grow as a Software Developer while
+            contributing my skills, dedication, and creativity to building impactful applications.
+          </p>
+          <a class="btn btn-primary" href="#contact">Contact Me</a>
         </div>
       </div>
-    </div>
+    </section>
 
-    <div class="education-row" id="internship">
-      <div class="education-column">
-        <h3 class="title">Internship<span class="animate scroll" style="--i:7;"></span></h3>
-
-        <div class="education-box">
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2020 - 2021</div>
-              <h3>Web Development - Internpe</h3>
-              <p> Web Development Intern: Developed responsive web pages using HTML, CSS, and JavaScript,
-                and collaborated with the team on debugging and feature implementation.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2021 - 2022</div>
-              <h3>UI/UX Design Intern - CodSoft</h3>
-              <p>Designed user-friendly interfaces and improved user experience through wireframes,
-                prototypes, and usability testing. Focused on creating intuitive and visually appealing
-                designs.</p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2023</div>
-              <h3>Python programming Intern - OASIS INFOBYTE </h3>
-              <p>Developed Python scripts, implemented algorithms, and automated tasks to improve
-                efficiency and problem-solving skills.
-                Gained hands-on experience in real-world projects, teamwork, version control (Git), and
-                professional development workflows.</p>
-            </div>
-          </div>
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2023</div>
-              <h3> Full Stack Development Intern - CodeAlpha </h3>
-              <p>Developed and maintained web applications using front-end and back-end technologies.
-                Implemented responsive features, optimized performance, and collaborated on debugging
-                and deployment.</p>
-            </div>
-          </div>
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2023</div>
-              <h3> Software Development Intern - CODTECH IT SOLUTIONS </h3>
-              <p>Worked on building and optimizing software modules, participated in code reviews, and
-                applied best coding practices using [technologies]. </p>
-            </div>
-          </div>
-
-          <div class="education-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2022 - 2023</div>
-              <h3>Data Analyst Intern - Hackveda Solutions </h3>
-              <p>Collected, cleaned, and analyzed datasets to derive actionable insights. Created
-                visualizations and reports to support data-driven decision-making.
-              <p>
-            </div>
-          </div>
-
-
-
-          <span class="animate scroll" style="--i:8;"></span>
-        </div>
+    <!-- Education and Certifications -->
+    <section class="education section" id="education">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY BACKGROUND</p>
+        <h2>My <span>Journey</span></h2>
       </div>
-    </div>
-  </section>
-
-  <!-- projects section design -->
-  <section class="projects" id="projects">
-    <h2 class="heading">My <span>Projects</span><span class="animate scroll" style="--i:1;"></span></h2>
-
-    <div class="projects-row">
-      <div class="projects-column">
-        <h3 class="title">Projects<span class="animate scroll" style="--i:2;"></span></h3>
-
-        <div class="projects-box">
-          <div class="projects-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2023</div>
-              <h3>E-Commerce Website</h3>
-              <p>Created a fully functional e-commerce platform with product listings, cart, and checkout features.
-                Implemented a user-friendly design to enhance shopping experience. Demonstrates skills in web
-                development, database management, and secure transactions.</p>
-              <a href="https://jayaaravindh-13.github.io/e-commerce/" target="_blank" class="btn">Live Demo</a>
-            </div>
+      <div class="journey-grid">
+        <div class="journey-column reveal">
+          <h3 class="column-title"><i class="bx bxs-graduation"></i> Education</h3>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2017 - 2018</p>
+                <h4>Secondary School</h4>
+                <h5>Vira Raghava Higher Secondary</h5>
+                <p>Built a strong foundation in Science while actively participating in Science club activities. Gained skills in teamwork, problem-solving, and leadership, shaping my academic and personal growth.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2018 - 2020</p>
+                <h4>Higher Secondary School</h4>
+                <h5>Vira Raghava Higher Secondary</h5>
+                <p>Studied Computer Science, Mathematics, and related subjects, building a strong technical foundation. Engaged in projects and competitions, developing problem-solving, coding, and analytical skills.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2022 - 2026</p>
+                <h4>Undergraduate</h4>
+                <h5>St. Joseph's College Of Engineering And Technology</h5>
+                <p>Studied core Computer Science subjects, including programming, data structures, algorithms, and software development. Completed projects and internships, enhancing problem-solving, coding, and practical engineering skills.</p>
+              </div>
+            </article>
           </div>
-
-          <div class="projects-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2023</div>
-              <h3>Portfolio Website</h3>
-              <p>Developed a personal portfolio website to showcase my projects and skills. Designed with a modern,
-                responsive layout for seamless viewing across devices. Highlights creativity, technical expertise, and
-                commitment to professional growth.</p>
-              <a href="https://example.com/portfolio-demo" target="_blank" class="btn">Live Demo</a>
-            </div>
-          </div>
-          <div class="projects-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2023</div>
-              <h3>Calculator</h3>
-              <p>This project is a simple calculator application designed to perform basic arithmetic operations such as
-                addition, subtraction, multiplication, and division. It provides a user-friendly interface for quick and
-                accurate calculations. The project demonstrates core programming concepts like input handling, logic
-                implementation, and output display.</p>
-              <a href="https://jayaaravindh-13.github.io/calculator/" target="_blank" class="btn">Live Demo</a>
-            </div>
-          </div>
-
-          <div class="projects-content">
-            <div class="content">
-              <div class="year"><i class='bx bxs-calendar'></i> 2024</div>
-              <h3>to-Do-List App</h3>
-              <p>Developed a to-do list application to help users organize daily tasks efficiently. Features task
-                creation, editing, and deletion with a simple, intuitive interface. Showcases skills in CRUD operations,
-                UI design, and user interaction.</p>
-              <a href="https://jayaaravindh-13.github.io/Focus-To-Do-List/" target="_blank" class="btn">Live Demo</a>
-            </div>
-          </div>
-
-
-          <span class="animate scroll" style="--i:3;"></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- skills section design -->
-  <section class="skills" id="skills">
-    <h2 class="heading">My <span>Skills</span><span class="animate scroll" style="--i:1;"></span></h2>
-
-    <div class="skills-row">
-      <div class="skills-column">
-        <h3 class="title">Coding Skills<span class="animate scroll" style="--i:2;"></span></h3>
-
-        <div class="skills-box">
-          <div class="skills-content">
-            <div class="progress-circle" data-progress="90">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">HTML <span>90%</span></div>
-            </div>
-
-            <div class="progress-circle" data-progress="80">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">CSS <span>80%</span></div>
-            </div>
-
-            <div class="progress-circle" data-progress="65">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">JavaScript <span>65%</span></div>
-            </div>
-
-            <div class="progress-circle" data-progress="75">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">Python <span>75%</span></div>
-            </div>
-          </div>
-          <span class="animate scroll" style="--i:3;"></span>
-        </div>
-      </div>
-
-      <div class="skills-column">
-        <h3 class="title">Professional Skills<span class="animate scroll" style="--i:5;"></span></h3>
-
-        <div class="skills-box">
-          <div class="skills-content">
-            <div class="progress-circle" data-progress="75">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">Web Design <span>75%</span></div>
-            </div>
-
-            <div class="progress-circle" data-progress="67">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">Web Development <span>85%</span></div>
-            </div>
-
-            <div class="progress-circle" data-progress="67">
-              <svg class="progress-ring" width="120" height="120">
-                <circle class="progress-ring__circle-bg" cx="60" cy="60" r="50" />
-                <circle class="progress-ring__circle" cx="60" cy="60" r="50" />
-              </svg>
-              <div class="progress-text">Graphic Design <span>67%</span></div>
-            </div>
-
-          </div>
-          <span class="animate scroll" style="--i:6;"></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- contact section design -->
-  <section class="contact" id="contact">
-    <h2 class="heading">Contact <span>Me</span><span class="animate scroll" style="--i:1;"></span></h2>
-
-    <div class="contact-info">
-      <div class="contact-item">
-        <i class='bx bxs-phone'></i>
-        <a href="tel:+91 6374629417">+91 6374629417</a>
-      </div>
-      <div class="contact-item">
-        <i class='bx bxl-github'></i>
-        <a href="https://github.com/jayaaravindh-13" target="_blank">github.com/jayaaravindh-13</a>
-      </div>
-      <div class="contact-item">
-        <i class='bx bxs-envelope'></i>
-        <a href="mailto:jayaaravindhan72@gmail.com">jayaaravindhan72@gmail.com</a>
-      </div>
-      <span class="animate scroll" style="--i:2;"></span>
-    </div>
-
-    <form action="#">
-      <div class="input-box">
-        <div class="input-field">
-          <input type="text" placeholder="Full Name" required>
-          <span class="focus"></span>
-        </div>
-        <div class="input-field">
-          <input type="text" placeholder="Email" required>
-          <span class="focus"></span>
         </div>
 
-        <span class="animate scroll" style="--i:3;"></span>
-      </div>
-      <div class="input-box">
-        <div class="input-field">
-          <input type="number" placeholder="Mobile Number" required>
-          <span class="focus"></span>
+        <div class="journey-column reveal">
+          <h3 class="column-title"><i class="bx bx-award"></i> Certifications</h3>
+          <div class="timeline">
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2025</p>
+                <h4>Human Computer Interaction</h4>
+                <h5>NPTEL</h5>
+                <p>Achieved a Silver Medal in a certified program on Human-Computer Interaction, demonstrating skills in usability, user experience, and interface design.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2025</p>
+                <h4>Certified Web Developer</h4>
+                <h5>Simplilearn</h5>
+                <p>Successfully completed a professional certification program, gaining expertise in HTML, CSS, JavaScript, and responsive web design.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2026</p>
+                <h4>Java Full Stack Development</h4>
+                <h5>Pentagon Space</h5>
+                <p>Completed a professional program covering Core Java, Advanced Java, Spring Boot, Hibernate, HTML, CSS, JavaScript, SQL, and responsive web application development.</p>
+              </div>
+            </article>
+            <article class="timeline-item">
+              <div class="timeline-card">
+                <p class="date"><i class="bx bxs-calendar"></i> 2025</p>
+                <h4>Green Skills &amp; Artificial Intelligence</h4>
+                <h5>Skills4Future</h5>
+                <p>Completed a foundation program focused on sustainable practices and AI concepts, gaining knowledge in emerging technologies and their real-world applications.</p>
+              </div>
+            </article>
+          </div>
         </div>
-        <div class="input-field">
-          <input type="text" placeholder="Email Subject" required>
-          <span class="focus"></span>
+      </div>
+    </section>
+
+    <!-- Internship -->
+    <section class="internship section section-alt" id="internship">
+      <div class="section-heading reveal">
+        <p class="eyebrow">PRACTICAL EXPERIENCE</p>
+        <h2>My <span>Internships</span></h2>
+      </div>
+      <div class="timeline internship-timeline reveal">
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <p class="date"><i class="bx bxs-calendar"></i> 2025 - 2026</p>
+            <h4>Software Developer Intern</h4>
+            <h5>Tech Vaseegrah</h5>
+            <p>Gained hands-on experience in software development, application development, and problem-solving. Worked on practical development tasks, collaborated with team members, and improved technical skills through real-world projects. Received a monthly stipend of ₹10,000 during the internship.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <p class="date"><i class="bx bxs-calendar"></i> 2020 - 2021</p>
+            <h4>Web Development Intern</h4>
+            <h5>Internpe</h5>
+            <p>Developed responsive web pages using HTML, CSS, and JavaScript, and collaborated with the team on debugging and feature implementation.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <p class="date"><i class="bx bxs-calendar"></i> 2022 - 2023</p>
+            <h4>Full Stack Development Intern</h4>
+            <h5>CodeAlpha</h5>
+            <p>Developed and maintained web applications using front-end and back-end technologies. Implemented responsive features, optimized performance, and collaborated on debugging and deployment.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-card">
+            <p class="date"><i class="bx bxs-calendar"></i> 2022 - 2023</p>
+            <h4>Software Development Intern</h4>
+            <h5>CODTECH IT SOLUTIONS</h5>
+            <p>Worked on building and optimizing software modules, participated in code reviews, and applied best coding practices.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal">
+        <p class="eyebrow">WHAT I'VE BUILT</p>
+        <h2>My <span>Projects</span></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="bx bx-package"></i></div>
+          <p class="date"><i class="bx bxs-calendar"></i> 2026</p>
+          <h3>Warehouse Management System</h3>
+          <p>Developed using Core Java, JDBC, and PostgreSQL. Implemented Product In/Out, Stock Management, Supplier Management, and Purchase Order modules using JDBC CRUD operations. Generated sales reports using SQL queries and used Joins and Transactions for efficient database management.</p>
+          <div class="tags"><span>Core Java</span><span>JDBC</span><span>PostgreSQL</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="bx bx-globe"></i></div>
+          <p class="date"><i class="bx bxs-calendar"></i> 2025</p>
+          <h3>Portfolio Website</h3>
+          <p>Developed a personal portfolio website to showcase projects and skills. Designed with a modern, responsive layout for seamless viewing across devices, highlighting creativity, technical expertise, and commitment to professional growth.</p>
+          <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="bx bx-shield-quarter"></i></div>
+          <p class="date"><i class="bx bxs-calendar"></i> 2026</p>
+          <h3>Federated GANs for Secure Healthcare Analytics</h3>
+          <p>Developed a privacy-preserving Federated Learning framework using GANs and Homomorphic Encryption for secure healthcare analytics. Enhanced data security, model accuracy, and decentralized AI training while protecting sensitive patient information.</p>
+          <div class="tags"><span>Federated Learning</span><span>GANs</span><span>Homomorphic Encryption</span></div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-icon"><i class="bx bx-task"></i></div>
+          <p class="date"><i class="bx bxs-calendar"></i> 2024</p>
+          <h3>To-Do-List App</h3>
+          <p>Developed a to-do list application to help users organize daily tasks efficiently. Features task creation, editing, and deletion with a simple, intuitive interface. Showcases skills in CRUD operations, UI design, and user interaction.</p>
+          <div class="tags"><span>JavaScript</span><span>CRUD</span><span>UI Design</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills: circular progress meters removed; cards only -->
+    <section class="skills section section-alt" id="skills">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MY TOOLKIT</p>
+        <h2>My <span>Skills</span></h2>
+      </div>
+      <div class="skills-container">
+        <article class="skills-box reveal">
+          <div class="skill-icon"><i class="bx bx-code-alt"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Building responsive and user-friendly interfaces.</p>
+          <ul><li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li></ul>
+        </article>
+        <article class="skills-box reveal">
+          <div class="skill-icon"><i class="bx bx-server"></i></div>
+          <h3>Backend Development</h3>
+          <p>Developing application logic and server-side features.</p>
+          <ul><li>Core Java</li><li>Advanced Java</li><li>JDBC</li><li>Hibernate</li><li>Spring Core</li><li>Spring Boot</li><li>Servlet</li></ul>
+        </article>
+        <article class="skills-box reveal">
+          <div class="skill-icon"><i class="bx bx-data"></i></div>
+          <h3>Tools &amp; Database</h3>
+          <p>Working with development tools and relational databases.</p>
+          <ul><li>Oracle SQL</li><li>MySQL</li><li>PostgreSQL</li><li>VS Code</li><li>GitHub</li></ul>
+        </article>
+        <article class="skills-box reveal">
+          <div class="skill-icon"><i class="bx bx-group"></i></div>
+          <h3>Soft Skills</h3>
+          <p>Collaborating effectively and approaching challenges constructively.</p>
+          <ul><li>Communication</li><li>Teamwork</li><li>Problem-Solving</li><li>Time Management</li><li>Leadership</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section" id="contact">
+      <div class="section-heading reveal">
+        <p class="eyebrow">LET'S CONNECT</p>
+        <h2>Contact <span>Me</span></h2>
+      </div>
+      <div class="contact-info reveal">
+        <a class="contact-item" href="tel:+916374629417"><i class="bx bxs-phone"></i><span>+91 6374629417</span></a>
+        <a class="contact-item" href="https://github.com/jayaaravindhan-13" target="_blank" rel="noopener noreferrer"><i class="bx bxl-github"></i><span>github.com/jayaaravindhan-13</span></a>
+        <a class="contact-item" href="mailto:jayaaravindhan13@gmail.com"><i class="bx bxs-envelope"></i><span>jayaaravindhan13@gmail.com</span></a>
+      </div>
+      <form class="contact-form reveal" id="contact-form">
+        <div class="input-row">
+          <label><span class="sr-only">Full Name</span><input type="text" name="name" placeholder="Full Name" autocomplete="name" required></label>
+          <label><span class="sr-only">Email Address</span><input type="email" name="email" placeholder="Email Address" autocomplete="email" required></label>
         </div>
+        <div class="input-row">
+          <label><span class="sr-only">Mobile Number</span><input type="tel" name="mobile" placeholder="Mobile Number" autocomplete="tel"></label>
+          <label><span class="sr-only">Email Subject</span><input type="text" name="subject" placeholder="Email Subject" required></label>
+        </div>
+        <label><span class="sr-only">Your Message</span><textarea name="message" rows="6" placeholder="Your Message" required></textarea></label>
+        <button class="btn btn-primary submit-btn" type="submit">Send Message</button>
+        <p class="form-note" id="form-note" role="status">The form opens your email app with your message ready to send.</p>
+      </form>
+    </section>
+  </main>
 
-        <span class="animate scroll" style="--i:5;"></span>
-      </div>
-
-      <div class="textarea-field">
-        <textarea name="" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
-        <span class="focus"></span>
-
-        <span class="animate scroll" style="--i:7;"></span>
-      </div>
-
-      <div class="btn-box btns">
-        <button type="submit" class="btn">Submit</button>
-
-        <span class="animate scroll" style="--i:9;"></span>
-      </div>
-    </form>
-  </section>
-
-  <!-- footer design -->
+  <!-- Footer -->
   <footer class="footer">
-    <div class="footer-text">
-      <p>Copyright &copy; Portfolio. by Jaya Aravindhan</p>
-      <span class="animate scroll" style="--i:1;"></span>
-    </div>
-
-    <div class="footer-clock">
-      <span id="digital-clock"></span>
-      <span class="animate scroll" style="--i:2;"></span>
-    </div>
-
-    <div class="footer-iconTop">
-      <a href="#"><i class='bx bx-up-arrow-alt'></i></a>
-      <span class="animate scroll" style="--i:3;"></span>
-    </div>
+    <p>Copyright &copy; <span id="year"></span> Portfolio. by Jaya Aravindhan</p>
+    <div class="footer-clock"><i class="bx bx-time-five"></i><span id="digital-clock">--:--:--</span></div>
+    <a class="back-to-top" href="#home" aria-label="Back to top"><i class="bx bx-up-arrow-alt"></i></a>
   </footer>
 
   <script src="script.js"></script>
 </body>
-
 </html>
